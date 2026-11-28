@@ -1,0 +1,10 @@
+{
+  "item.forbiddenfruit.forbidden_fruit": "Forbidden Fruit",
+  "tooltip.forbiddenfruit.forbidden_fruit": "A gleam of borrowed - or stolen - life force.",
+  "tooltip.forbiddenfruit.forbidden_fruit.arca": "An intact Arca would restore your lichdom on death.",
+  "message.forbiddenfruit.cannot_eat": "You must be a lich with an active, intact Arca to eat this fruit.",
+  "message.forbiddenfruit.became_human": "Your undeath recedes. Your Arca binding has been severed.",
+  "message.forbiddenfruit.recorded_arca": "Your Arca was recorded at %s — X: %s, Y: %s, Z: %s.",
+  "message.forbiddenfruit.escaped": "Your Arca is lost and undeath claims you once more.",
+  "message.forbiddenfruit.returned": "Your Arca calls you back. Undeath engulfed you once more."
+}
